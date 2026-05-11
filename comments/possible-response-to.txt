@@ -1,4 +1,3 @@
-personal_coffee-shops-for-working-in-buenos-aires
 personal_dejar-redes-sociales
 personal_primer-curso-nodejs
 personal_mi-primer-trabajo

@@ -47,9 +47,9 @@ function mapearDoble2(array) {
 }
 ```
 
-Empezando por la **expresividad**, como dijimos, es depende quién lo mire. O sea, si nunca vi un _map…_ y la verdad que me va a resultar raro el ejemplo 1, en cambio si vengo del mundo imperativo donde el* for(let i…)* lo repito mientras duermo, va a ser más fácil de leer. Sabiendo las 2 formas, me parece más fácil de leer la primera, en el segundo ejemplo tengo que ver qué hace con el array. Aunque con el nombre puedo suponer que hace un recorrido el for, después tengo que ver de qué forma va incrementando, también para asegurarme de que funcione correctamente.
+Empezando por la **expresividad**, como dijimos, depende de quién lo mire. O sea, si nunca vi un _map…_ y la verdad que me va a resultar raro el ejemplo 1, en cambio si vengo del mundo imperativo donde el _for(let i…)_ lo repito mientras duermo, va a ser más fácil de leer. Sabiendo las 2 formas, me parece más fácil de leer la primera, en el segundo ejemplo tengo que ver qué hace con el array. Aunque con el nombre puedo suponer que hace un recorrido el for, después tengo que ver de qué forma va incrementando, también para asegurarme de que funcione correctamente.
 
-Analizando las **abstracciones** de cada uno, el primer ejemplo define una para preocuparnos de la implementación de doble en otro lado. Además dentro de mapearDoble1 usa map para recorrer el array, abstrayéndose de cómo lo recorre y pasándole solamente la función de mapeo. No solamente me despreocupo de la implementación de las otras funciones cuando tengo abtrastracciones, sino que ahora el código está más desacomplado también, lo que nos da más flexibilidad para cambios y re-utilización.
+Analizando las **abstracciones** de cada uno, el primer ejemplo define una para preocuparnos de la implementación de doble en otro lado. Además dentro de mapearDoble1 usa map para recorrer el array, abstrayéndose de cómo lo recorre y pasándole solamente la función de mapeo. No solamente me despreocupo de la implementación de las otras funciones cuando tengo abstracciones, sino que ahora el código está más desacoplado también, lo que nos da más flexibilidad para cambios y re-utilización.
 
 Finalmente podemos decir que el ejemplo 1 es más **declarativo** que el 2, al tener código basado más en definiciones que algoritmia. Esto se puede ver cuando se lee la firma de una función. Quizás se lee mejor que es una “definición” con una notación del estilo:
 
@@ -69,7 +69,7 @@ Con lo que vimos ya hay ciertas reglas generales que podríamos empezar a aplica
 
 - Intentar escribir un programa basado en definiciones más que implementaciones (declaratividad).
 
-Pero se nos podrían ocurrir otras reglas o restricciones para generar “mejor” código. Ahí es donde entran en juego los paradigmas de programación, que nos da ciertos conceptos estandarizados y conocidos con las cuales trabajar.
+Pero se nos podrían ocurrir otras reglas o restricciones para generar “mejor” código. Ahí es donde entran en juego los paradigmas de programación, que nos dan ciertos conceptos estandarizados y conocidos con los cuales trabajar.
 
 Vale aclarar que el uso de un paradigma no es excluyente del uso de otro, muchas veces se suelen mezclar conceptos de paradigmas, o se aplican en parte según lo que le sirva a las personas que trabajen con el mismo.
 
@@ -192,8 +192,8 @@ const unaHeladera = Heladera([
 const unaComida = unaHeladera.verComida("Milanesa");
 const unaPersona = Persona("Pepe", 100);
 
-// las entradas fueron declaradas cuando se ejecuto Comida(),
-// las mismas estan en el closure de las funciones nombre() y serComido(),
+// las entradas fueron declaradas cuando se ejecutó Comida(),
+// las mismas están en el closure de las funciones nombre() y serComido(),
 // para cambiar esas variables hay que hacer una comida nueva, no puede ser sobre la misma.
 // aclarando, el estado actual es: { Milanesa, 30, 1 }
 unaComida; // {nombre: ƒ, serComido: ƒ}
@@ -255,7 +255,7 @@ function filtrarMayores(personas) {
 
 Si vemos en el **ejemplo 2**, lo único que cambia es el criterio de filtro entre las 2 funciones que se definen, seguimos escribiendo cómo recorrer el array cuando lo podríamos abstraer. Vemos cómo lo podemos hacer haciendo uso de la función _.filter_ y pasándole como parámetro el criterio de filtro.
 
-Ganamos expresividad porque es más legible, hacemos buen uso de abstracciones obteniendo una función mucho más flexible a cambios y ganamos declaratividad ya que si vemos cada función del **ejemplo 1** son algo más parecido a definiciones que una serie de pasos. Qué más querés?
+Ganamos expresividad porque es más legible, hacemos buen uso de abstracciones obteniendo una función mucho más flexible a cambios y ganamos declaratividad ya que si vemos cada función del **ejemplo 1** es algo más parecido a definiciones que una serie de pasos. Qué más querés?
 
 ## Cerrando
 
@@ -265,7 +265,7 @@ Hay un montón de otros conceptos para ver, esto es solo un pantallazo de lo que
 
 - [¡Aprende Haskell por el bien de todos!](http://aprendehaskell.es/main.html)
 - [Quilombo Driven Development](https://www.youtube.com/channel/UCiAxxHXVLBwlW72EhZweX3Q)
-- [The Rise and Fall of Funcional Programming](https://medium.com/javascript-scene/the-rise-and-fall-and-rise-of-functional-programming-composable-software-c2d91b424c8c)
+- [The Rise and Fall of Functional Programming](https://medium.com/javascript-scene/the-rise-and-fall-and-rise-of-functional-programming-composable-software-c2d91b424c8c)
 - [Brian Lonsdorf](https://twitter.com/drboolean)
 - [Eric Elliott](https://twitter.com/_ericelliott)
 

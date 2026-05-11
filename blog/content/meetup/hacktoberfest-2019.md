@@ -7,7 +7,7 @@ category: meetup
 type: public
 ---
 
-Para el [#Hacktoberfest](https://hacktoberfest.digitalocean.com), al no haber visto que se haga uno en donde vivo el año pasado y como profesor de [Comunidad IT](http://www.comunidadit.org/), me pareció buena idea proper de hacer un workshop explicando git y GitHub, e intentando contribuir a proyectos Open Source entre todos los participantes.
+Para el [#Hacktoberfest](https://hacktoberfest.digitalocean.com), al no haber visto que se haga uno en donde vivo el año pasado y como profesor de [Comunidad IT](http://www.comunidadit.org/), me pareció buena idea proponer hacer un workshop explicando git y GitHub, e intentando contribuir a proyectos Open Source entre todos los participantes.
 
 El evento era abierto para cualquier que quiera participar, y se hizo en las oficinas de [Comunidad IT](http://www.comunidadit.org/).
 

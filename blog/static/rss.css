@@ -11,8 +11,17 @@
   --text: #2c2c2c;
   --item-bg-color: #fff;
   --item-border-color: #5e5e5e;
-  --item-title-color: #326a32;
-  --item-link-color: #0e2edc;
+  --item-title-color: #000;
+  --item-link-color: #0d338c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #202020;
+    --text: #dbdbdb;
+    --item-bg-color: #202020;
+    --item-title-color: #fff;
+    --item-link-color: #8df6ff;
+  }
 }
 
 rss {
@@ -76,16 +85,4 @@ channel > item > category,
 channel > item > link,
 channel > item > source {
   display: none;
-}
-
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-color: #161718;
-    --text: #dbdbdb;
-    --item-bg-color: #202020;
-    --item-border-color: #5e5e5e;
-    --item-title-color: #6ae56a;
-    --item-link-color: #66c8ff;
-  }
 }

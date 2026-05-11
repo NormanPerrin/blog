@@ -1,5 +1,3 @@
-default: scp-blog
-
 clear:
 	rm -fr ./blog/dist/*
 
@@ -12,30 +10,16 @@ build-indexes:
 build-posts:
 	node ./dist/build-posts/build-posts.js
 
-build-comments:
-	node ./dist/build-comments/build.js
+sync-static:
+	rsync -r blog/static/ blog/dist
 
 build-blog:
 	make clear
 	npm run build
 	make build-posts
 	make build-indexes
-	make build-comments
-	rsync -r blog/static/ blog/dist
+	make sync-static
 	make build-rss
-
-scp-files:
-	rsync -azr files/ me:/var/www/files.nperrin.io
-
-scp-blog:
-	ssh me 'rm -fr /var/www/nperrin.io/*'
-	make build-blog
-	make scp-comments
-	rsync -azr blog/dist/ me:/var/www/nperrin.io
-
-scp-comments:
-	rsync -azr comments/*.html me:/home/rex/comments
-	scp ./comments/possible-response-to.txt me:/home/rex/comments/
 
 dev:
 	npm run build
@@ -44,10 +28,6 @@ dev:
 build-server:
 	npm run build
 
-scp-server:
-	make build-server
-	ssh me 'rm -fr /home/rex/server'
-	scp -r ./dist/server me:/home/rex/server
-
-download-comments:
-	scp me:/home/rex/comments/comments.json ./comments/comments.json
+deploy:
+	make build-blog
+	WRANGLER_CACHE_DIR=/tmp/wrangler-cache npx wrangler pages deploy blog/dist --project-name=nperrin --branch=main

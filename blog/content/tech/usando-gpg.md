@@ -13,7 +13,7 @@ Para cualquier persona que quiera comunicarse de forma segura, protegiendo el co
 
 ## Para quién no
 
-La encriptación de datos no protege tu anonimidad, eso dependerá de la plataforma que uses para comunicarte, solo te asegura que tu mensaje no podrá ser leido, salvo por la persona con la que quieras comunicarte.
+La encriptación de datos no protege tu anonimidad, eso dependerá de la plataforma que uses para comunicarte, solo te asegura que tu mensaje no podrá ser leído, salvo por la persona con la que quieras comunicarte.
 
 Por ejemplo, si usas **gpg** para encriptar un mensaje y lo publicas en Facebook, nadie podrá leerlo (salvo el recipiente, más detalles luego) pero todos sabrán que has publicado ese mensaje.
 
@@ -177,7 +177,7 @@ Hola Norman. ¿Querés que lleve algo para el asado?
 
 ¿Cómo puedo usar esto con mail, slack, whatsapp?
 
-Algunos programas tienen soporte para **gpg**, como [Thunderbird](https://www.thunderbird.net/es-ES/) con [Enigmail](https://enigmail.net/index.php/en/) para los mails, también escuché que [mutt](http://www.mutt.org/), y probablemente muchos otros clientes de mail. También he visto de una extensión de Chrome para encriptar mails desde gmail... pero no me acuerdo cuál era, ya que usé Thunderbird cuando quise usar **gpg**.
+Algunos programas tienen soporte para **gpg**, como [Thunderbird](https://www.thunderbird.net/es-ES/) con [Enigmail](https://enigmail.net/index.php/en/) para los mails, también escuché que [mutt](http://www.mutt.org/), y probablemente muchos otros clientes de mail. También vi una extensión de Chrome para encriptar mails desde gmail... pero no me acuerdo cuál era, ya que usé Thunderbird cuando quise usar **gpg**.
 
 Para otros programas que no tienen soporte, no queda otra que encriptar el mensaje y enviarlo. Quizás sea una buena idea usar más mail.
 
@@ -188,7 +188,7 @@ Para otros programas que no tienen soporte, no queda otra que encriptar el mensa
 
 ## Conclusiones
 
-Parece que el uso de **gpg** no es tan críptico como hemos visto. Los comando son bastante intuitivos y el manual que tienen es muy bueno.
+Parece que el uso de **gpg** no es tan críptico como hemos visto. Los comandos son bastante intuitivos y el manual que tienen es muy bueno.
 
 Aunque su uso básico no pasa de lo que expliqué. Es interesante leer el manual de gpg (es bastante directo) `man gpg` donde verán más funcionalidades y opciones de **gpg** para su uso.
 

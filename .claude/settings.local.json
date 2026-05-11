@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(CODE=__TRACKED_VAR__/.local/code make build-blog)",
+      "Bash(npx wrangler *)"
+    ]
+  }
+}

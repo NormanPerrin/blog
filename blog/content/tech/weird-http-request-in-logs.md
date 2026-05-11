@@ -586,7 +586,7 @@ No 500 responses by luck :D
 ```
 </details>
 
-Some requests might be part of some protocol I'm don't know, and maybe I missed something filtering the requests, but I think the majority are exploits for PHP, Wordpress and bad configured proxy servers.
+Some requests might be part of some protocol I don't know, and maybe I missed something filtering the requests, but I think the majority are exploits for PHP, Wordpress and badly configured proxy servers.
 
 <details>
 <summary>Then some POST requests</summary>

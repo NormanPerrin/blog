@@ -4,9 +4,10 @@ type ListProps = {
   category_title: string
   category: string
   post_list: string
+  styles: string
 }
 
-export function list_post({category_title, category, post_list}: ListProps) {
+export function list_post({ category_title, category, post_list, styles }: ListProps) {
   return `<!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-us" xml:lang="en-us">
 <title>My blog | ${category_title}</title>
@@ -27,7 +28,10 @@ export function list_post({category_title, category, post_list}: ListProps) {
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png" />
 <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#54c99d" />
-<link rel="stylesheet" href="/list.css" />
+
+<style>
+${styles}
+</style>
 
 <header>
   <nav>

@@ -1,15 +1,20 @@
 :root {
-  --highlight: #edeeea;
-  --border: #5e5e5e;
-  --secondary-text: #727272;
-  --link: #786407;
-  --text: #2c2c2c;
-  --shadow: 0px 2px 5px #c2c2c2;
   --bg-color: #f6f6f6;
-  --header-bg-color: #f2f2ed;
+  --text: #2c2c2c;
+  --link: #0d338c;
+  --title: #000;
+  --border: #5e5e5e;
+  --highlight: #edeeea;
 }
-
-* { box-sizing: border-box; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #202020;
+    --link: #8df6ff;
+    --text: #dbdbdb;
+    --title: #fff;
+    --highlight: #272b30;
+  }
+}
 
 html {
   line-height: 1.5;
@@ -25,22 +30,22 @@ body {
   max-width: 600px;
 }
 
-header nav { border-bottom: 2px solid var(--border) }
+header nav {
+  border-bottom: 2px solid var(--border) 
+}
 header nav a:hover {
   text-decoration: underline;
   background-color: unset;
 }
 
+h1, h2 { color: var(--title); }
 h1 {
-  font-size: 32px;
-  font-weight: 600;
+  font-weight: 400;
   text-align: center;
 }
 h2 {
-  font-size: 1.2rem;
   font-weight: 500;
   border-bottom: 2px solid var(--border);
-  padding: .5rem;
 }
 
 a {
@@ -55,11 +60,14 @@ a[rel="home"] span {
   font-style: normal;
 }
 
-p[role="listitem"] { margin: 0; }
+p[role="listitem"] {
+  margin: 0;
+  text-wrap: pretty;
+}
 
 footer {
   margin-top: 5rem;
-  margin: 4rem auto;
+  margin: 2rem auto;
   padding: 1rem;
 }
 
@@ -81,22 +89,9 @@ main nav a:hover {
 
 main nav a .title { font-weight: 500; }
 main nav a .description { color: var(--text); }
-main nav a .time { color: var(--secondary-text); }
+main nav a .time { color: var(--text); }
 
 @media (max-width: 600px) {
   nav a { text-align: center; }
   nav a span { display: block; }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-color: #202020;
-    --link: #e1d4af;
-    --text: #dbdbdb;
-    --highlight: #29291e;
-    --border: #5e5e5e;
-    --shadow: 0px 2px 5px #383838;
-    --header-bg-color: #161718;
-    --secondary-text: #727272;
-  }
 }

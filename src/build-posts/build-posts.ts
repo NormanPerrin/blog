@@ -1,5 +1,5 @@
 import { spawn } from "child_process"
-import { existsSync, readdirSync, mkdirSync, createReadStream } from "fs"
+import { existsSync, readdirSync, mkdirSync, createReadStream, readFileSync } from "fs"
 import { writeFile } from "fs/promises"
 import { join } from "path"
 import { randomHash } from "../helpers"
@@ -31,6 +31,7 @@ async function run() {
       const metadata = await head_info(post_path)
 
       const url = join(category, filename.replace('.md', ''))
+      const styles = readFileSync(join(project_dir, 'blog/parts/post.css'), 'utf8')
       const file_content = ''.concat(
         header({
           title: metadata.title,
@@ -39,10 +40,11 @@ async function run() {
           category: metadata.category,
           published: metadata.published,
           keywords: metadata.keywords,
-          url
+          url,
+          styles,
         }),
         await body(post_path),
-        footer(metadata.lang, url)
+        footer(metadata.lang)
       )
 
       console.log(`> ${post_dist.split('/').pop()}`)
@@ -54,7 +56,7 @@ async function run() {
 }
 
 function body(path: string): Promise<string> {
-  const pandoc_process = spawn('pandoc', ['-f', 'markdown', '-t', 'html', '--no-highlight', path])
+  const pandoc_process = spawn('pandoc', ['-f', 'markdown', '-t', 'html', '--syntax-highlighting=none', path])
   let rtnBody = ''
 
   return new Promise((resolve, reject) => {

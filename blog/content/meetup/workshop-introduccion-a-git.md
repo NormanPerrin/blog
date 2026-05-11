@@ -9,7 +9,7 @@ type: public
 
 Link al workshop que creé: [Introducción a Git y GitHub](https://github.com/NormanPerrin/introduccion-a-git-y-github).
 
-El workshop no se podría heber hecho sin la ayuda de:
+El workshop no se podría haber hecho sin la ayuda de:
 
 - [picante verde](https://picanteverde.wordpress.com/).
 - [Jessi](https://twitter.com/JessiePenaloza).

@@ -60,7 +60,7 @@ If you don't want to type your passphrase every time, try doing
 $ ssh-add
 ```
 
-That will add your private key into the shh agent so you don't have to type it again.
+That will add your private key into the ssh agent so you don't have to type it again.
 
 Then, if you don't even want to type the user and host, you can modify your `.ssh/config` with this info (replacing with your data).
 
@@ -89,7 +89,7 @@ $ ssh <CONFIG_NAME>
 - `UsePAM` -> `no`.
 - `PasswordAuthentication` -> `no`
 - `PermitEmptyPasswords` -> `no`
-- `Port` -> some other port. Remember the port you choosed.
+- `Port` -> some other port. Remember the port you chose.
 
 And now restart the ssh server:
 

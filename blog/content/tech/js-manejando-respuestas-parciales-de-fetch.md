@@ -132,7 +132,7 @@ Para este ejemplo, quedaría así:
 </script>
 ```
 
-Aunque un poco más complicado, porque hay que transormar un [`Uint8Array`](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array) a `string`, ahora funciona tanto en Chrome como en Firefox!
+Aunque un poco más complicado, porque hay que transformar un [`Uint8Array`](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array) a `string`, ahora funciona tanto en Chrome como en Firefox!
 
 ![](/videos/fetch-on-chrome.mp4)
 
@@ -141,7 +141,7 @@ Y probablemente a futuro podamos concatenar streams para el procesamiento de los
 
 ## Websockets
 
-Es cierto que esto mismo es posible con Websockets, aunque la implementación aumenta un poco en complejidad, gran parte de la complejidad siendo el manteniemiento de estas conexiones.
+Es cierto que esto mismo es posible con Websockets, aunque la implementación aumenta un poco en complejidad, gran parte de la complejidad siendo el mantenimiento de estas conexiones.
 
 Obvio que tiene su caso de uso, y cada uno decidirá en dónde es mejor usarlo, pero ahora saben de otra alternativa.
 

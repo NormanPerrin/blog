@@ -1,4 +1,4 @@
-import { readdirSync, writeFileSync } from "fs"
+import { readdirSync, writeFileSync, readFileSync } from "fs"
 import { writeFile, appendFile } from "fs/promises"
 import { join } from "path"
 import { space } from "../helpers"
@@ -20,6 +20,7 @@ async function run() {
     const category_path = join(content_dir, category)
     const out_path = join(project_dir, 'blog/dist/', category, 'index.html')
     const posts = await posts_from_path(category_path)
+    const styles = readFileSync(join(project_dir, 'blog/parts/list.css'), 'utf8')
     const post_list = posts
       .map(list_item)
       .map(add_4_spaces)
@@ -27,7 +28,8 @@ async function run() {
     const file_content = list_post({
       category: category,
       category_title: category.replace(/^\w/, c => c.toUpperCase()),
-      post_list
+      post_list,
+      styles,
     })
 
     const possibleCategoryResponses = posts.map(post => post.link.split('/').slice(-2).join('_').replace('.html', '')).join('\n').concat('\n')
