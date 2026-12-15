@@ -30,4 +30,4 @@ build-server:
 
 deploy:
 	make build-blog
-	WRANGLER_CACHE_DIR=/tmp/wrangler-cache npx wrangler pages deploy blog/dist --project-name=nperrin --branch=main
+	set -a && . ./.env && set +a && WRANGLER_HIDE_BANNER=true WRANGLER_CACHE_DIR=/tmp/wrangler-cache npx wrangler pages deploy blog/dist --project-name=nperrin --branch=main

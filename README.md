@@ -96,7 +96,7 @@ It has its own error taxonomy (`HandlerErrors`, `AuthoriseErrors`) covering rate
 
 ## Deploying
 
-`make deploy` rebuilds the blog and ships `blog/dist/` to the Cloudflare Pages project `nperrin` via `npx wrangler pages deploy`. Wrangler will prompt for OAuth on first run; subsequent deploys are non-interactive.
+`make deploy` rebuilds the blog and ships `blog/dist/` to the Cloudflare Pages project `nperrin` via `npx wrangler pages deploy`. Credentials come from a gitignored `.env` at the repo root (`CLOUDFLARE_API_KEY`, `CLOUDFLARE_EMAIL`, `CLOUDFLARE_ACCOUNT_ID`, same as the other projects on casita), so deploys are non-interactive.
 
 ## TODO / known gaps
 
